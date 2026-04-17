@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>To do list App</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js" defer></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <main>
+        <article data-testid="test-todo-card" class="todo-card">
+            <div class="header">
+                <!-- priority badge  -->
+                    <span data-testid="test-todo-priority" class="high">High Priority</span>
+                    <!-- status  -->
+                    <!-- pending / in progress -->
+                    <span data-testid="test-todo-status" aria-label="Current status" class="pend">Pending</span>
+            </div>
+
+            <!-- task title  -->
+            <div class="title-container">
+                <!-- toggle or checkbox for completion  -->
+                <input type="checkbox" class="toggle" value="" id="todo-check" data-testid="test-todo-complete-toggle" aria-label="Mark task as complete"/>
+                <label for="">
+                    <h2 data-testid="test-todo-title">Finish HNG Stage 0 Task</h2>
+                </label>
+
+            </div>
+             <!-- task description  -->
+            <p data-testid="test-todo-description">Build accessible todo card with proper semantics and responsiveness</p>
+            
+            <!-- deadline  -->
+            <div  class="time-item">
+                <!-- deadline image  -->
+                <i data-lucide="calendar"></i>
+
+                <!-- deadline text   -->
+                <time class="" data-testid="test-todo-due-date" datetime="2026-04-20T18:00">Due Apr 20, 2026</time>
+
+                <!-- time remaining  -->
+                <div class="time-item" aria-live="polite">
+                    <!-- time remaining image (clock)  -->
+                    <span></span>
+                    <time data-testid="test-todo-time-remaining">Loading hint...</time>
+                </div>
+            </div>
+
+            
+            <ul data-testid="test-todo-tags" role="list">
+                <li data-testid="test-todo-tag-work" class="tag-chip">work</li>
+                <li data-testid="test-todo-tag-urgent" class="tag-chip">urgent</li>
+                <li class="tag-chip">hng</li>
+            </ul>
+
+            <div class="actions-row">
+                <button data-testid="test-todo-edit-button" class="btn-edit" aria-label="Edit this task">
+                    <!-- pencil icon & edit text -->
+                    <span></span> Edit
+                </button>
+                <button data-testid="test-todo-delete-button" class="btn-delete" aria-label="Delete this task">
+                    <!-- bin icon and delete text  -->
+                    <span></span> Delete
+                </button>
+            </div>
+                
+            
+        </article>
+    </main>
+</body>
+</html>
