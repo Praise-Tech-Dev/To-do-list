@@ -126,13 +126,20 @@ body {
 } */
 
 .time-item {
-    display: flex;
     align-items: center;
     gap: 6px;
     font-size: 14px;
     font-weight: 500;
+    display: flex;
+    gap: 5px;
+    justify-items: center;
 }
 
+
+i {
+    width: 12px;
+    height: 12px;
+}
 [data-testid="test-todo-due-date"] {
     color: var(--text-main);
 }
@@ -177,6 +184,9 @@ button {
     cursor: pointer;
     display: flex;
     transition: all 0.2s;
+    display: flex;
+    align-items: center;
+    gap: 5px;
 }
 
 .btn-edit {
